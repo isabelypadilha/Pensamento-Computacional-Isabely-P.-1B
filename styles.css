@@ -1,0 +1,25 @@
+body{
+    background-color: aliceblue;
+    color: black;
+}
+
+header {
+    font-size: 20px;
+    border-bottom: solid 4px black;
+    padding: 20px;
+}
+
+.chamada{
+    padding-top: 45px;
+    padding-bottom: 45px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    max-width: 30%;
+}
+
+img {
+    height: 200px;
+}
